@@ -1,0 +1,3 @@
+plt.plot() → quick & dirty
+
+ax.plot() → control & power
